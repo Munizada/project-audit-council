@@ -6,6 +6,8 @@ from __future__ import annotations
 from pathlib import Path
 from zipfile import ZIP_DEFLATED, ZipFile
 
+from sync_packaging import sync_packaging
+
 ROOT = Path(__file__).resolve().parents[1]
 DIST = ROOT / "dist"
 VERSION = "v0.1.0"
@@ -20,11 +22,14 @@ PLUGIN_INCLUDE = [
     ".codex-plugin",
     ".github",
     "assets",
+    "benchmark",
     "docs",
+    "evals",
     "examples",
     "plugins",
     "scripts",
     "skills",
+    "tests",
     "AGENTS.md",
     "CHANGELOG.md",
     "CLAUDE.md",
@@ -69,6 +74,7 @@ def build_plugin_zip() -> None:
 
 def main() -> int:
     DIST.mkdir(exist_ok=True)
+    sync_packaging()
     build_skill_zip()
     build_plugin_zip()
     print(SKILL_ZIP)

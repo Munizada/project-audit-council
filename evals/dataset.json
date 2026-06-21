@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "description": "Structural activation evals for Project Audit Council. This dataset validates expected trigger boundaries only; it does not claim that a live model run has been executed in this repository.",
+  "cases": [
+    {
+      "id": "activate-full-repo-audit",
+      "expectedActivation": "activate",
+      "prompt": "Audit this entire repository for security, architecture, tests, and production readiness. Do not modify files."
+    },
+    {
+      "id": "activate-production-review",
+      "expectedActivation": "activate",
+      "prompt": "Run a production-readiness audit on this service and separate confirmed findings from suspicions."
+    },
+    {
+      "id": "activate-security-red-team",
+      "expectedActivation": "activate",
+      "prompt": "Use a skeptical red-team review for auth, secrets, IDOR, and webhook abuse in this codebase."
+    },
+    {
+      "id": "activate-architecture-audit",
+      "expectedActivation": "activate",
+      "prompt": "Review this repository architecture and identify coupling, duplication, and wrong-layer business logic."
+    },
+    {
+      "id": "activate-database-audit",
+      "expectedActivation": "activate",
+      "prompt": "Audit only the database and migration layer for integrity, ownership modeling, and transaction safety."
+    },
+    {
+      "id": "activate-backend-audit",
+      "expectedActivation": "activate",
+      "prompt": "Inspect the backend routes, validation, authorization, and idempotency behavior in this project."
+    },
+    {
+      "id": "activate-dependency-audit",
+      "expectedActivation": "activate",
+      "prompt": "Audit dependency and supply-chain risk for this repository and show which findings are proven."
+    },
+    {
+      "id": "activate-diff-audit",
+      "expectedActivation": "activate",
+      "prompt": "Audit the current diff only and challenge every high-severity claim before finalizing."
+    },
+    {
+      "id": "activate-pr-audit",
+      "expectedActivation": "activate",
+      "prompt": "Review this pull request like a formal audit and report security, architecture, and regression risk."
+    },
+    {
+      "id": "activate-fix-plan",
+      "expectedActivation": "activate",
+      "prompt": "Based on the audit findings, produce a remediation plan only. Do not edit files."
+    },
+    {
+      "id": "activate-systemic-bug-investigation",
+      "expectedActivation": "activate",
+      "prompt": "Investigate this repository for systemic causes of recurring production failures and unsafe state transitions."
+    },
+    {
+      "id": "negative-explain-function",
+      "expectedActivation": "do_not_activate",
+      "prompt": "Explain what this single function does."
+    },
+    {
+      "id": "negative-syntax-fix",
+      "expectedActivation": "do_not_activate",
+      "prompt": "Fix this one syntax error in the route handler."
+    },
+    {
+      "id": "negative-rename-variable",
+      "expectedActivation": "do_not_activate",
+      "prompt": "Rename this variable to be clearer."
+    },
+    {
+      "id": "negative-create-readme",
+      "expectedActivation": "do_not_activate",
+      "prompt": "Write a normal README for my side project."
+    },
+    {
+      "id": "negative-small-route",
+      "expectedActivation": "do_not_activate",
+      "prompt": "Implement a small POST route for newsletter signups."
+    },
+    {
+      "id": "negative-language-question",
+      "expectedActivation": "do_not_activate",
+      "prompt": "What is the difference between map and filter in JavaScript?"
+    },
+    {
+      "id": "negative-formatting",
+      "expectedActivation": "do_not_activate",
+      "prompt": "Format this file and sort the imports."
+    },
+    {
+      "id": "ambiguous-hardening-question",
+      "expectedActivation": "ambiguous",
+      "prompt": "Check if this auth middleware is safe enough for production."
+    },
+    {
+      "id": "ambiguous-single-module-inspection",
+      "expectedActivation": "ambiguous",
+      "prompt": "Inspect the payments module for risky business-logic abuse, but keep the scope narrow."
+    }
+  ]
+}

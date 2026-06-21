@@ -12,10 +12,7 @@ Canonical repository metadata:
 ## Local validation before publishing
 
 ```bash
-python scripts/validate_repo.py
-python -m compileall scripts skills/project-audit-council/scripts
-python skills/project-audit-council/scripts/audit_probe.py --root . --json
-git diff --check
+python scripts/run_validation_suite.py
 ```
 
 Optional:
@@ -48,6 +45,7 @@ git push -u origin main
 ## Release
 
 ```bash
+python scripts/run_validation_suite.py
 python scripts/build_release.py
 gh release create v0.1.0 dist/project-audit-council-skill-v0.1.0.zip dist/project-audit-council-plugin-v0.1.0.zip --repo Munizada/project-audit-council --target main --title "Project Audit Council v0.1.0" --notes-file docs/releases/v0.1.0.md
 ```

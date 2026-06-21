@@ -21,6 +21,9 @@ Compatibility claims in this project use these states:
 | Claude public CLI commands | Documented | `claude plugin marketplace add` and `claude plugin install` are documented in current Anthropic docs |
 | Standalone Codex skill install | Documented | `~/.agents/skills/` path from current Codex docs |
 | Standalone Claude skill install | Documented | `~/.claude/skills/` path from current Claude docs |
+| Simulated installer safety | Validated | Installers are covered by temp-path tests where the required shell is available |
+| Activation eval dataset | Validated | Structural dataset exists; live model scoring remains a separate activity |
+| Synthetic benchmark | Validated | Small unsafe fixtures and expected findings are versioned in-repo |
 | Other Agent Skills-compatible tools | Not tested | The standalone skill folder is packaged, but compatibility depends on the host implementation |
 
 ## Compatibility boundaries

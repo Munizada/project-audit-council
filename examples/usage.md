@@ -1,5 +1,14 @@
 # Usage examples
 
+See also:
+
+- [auto-invocation.md](auto-invocation.md)
+- [explicit-invocation.md](explicit-invocation.md)
+- [full-audit-example.md](full-audit-example.md)
+- [diff-audit-example.md](diff-audit-example.md)
+- [skeptical-review-example.md](skeptical-review-example.md)
+- [synthetic-benchmark-report.md](synthetic-benchmark-report.md)
+
 ## Full repository audit
 
 ```text

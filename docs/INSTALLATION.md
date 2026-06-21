@@ -83,8 +83,21 @@ The repository ships helper installers:
 
 Each script supports dry-run mode and asks before overwriting unless `--force` or `-Force` is supplied.
 
+Verification after a manual skill install:
+
+```bash
+python scripts/validate_repo.py
+```
+
+For repository development and release work, prefer the full suite:
+
+```bash
+python scripts/run_validation_suite.py
+```
+
 ## Notes
 
 - The plugin package is namespaced by plugin name.
 - The standalone skill is not namespaced by a plugin prefix.
 - Other Agent Skills-compatible tools may use different discovery directories. Copy the `skills/project-audit-council/` folder to the location that tool expects.
+- Automated tests in this repository simulate installs with temp directories so the validation suite does not rely on modifying a real global setup.

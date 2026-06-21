@@ -176,6 +176,11 @@ Use Project Audit Council in diff mode for the current changes and challenge eve
 
 More examples live in [examples/usage.md](examples/usage.md).
 
+Activation boundaries are intentionally narrow:
+
+- it should activate for repository audits, PR or diff audits, red-team reviews, production checks, systemic bug investigations, and remediation planning
+- it should not activate for ordinary feature implementation, single-function explanations, variable renames, formatting-only work, or other small localized edits unless the user explicitly asks for an audit
+
 ## Evidence Standard
 
 Confirmed findings require evidence. A strong report ties every issue to one or more of:
@@ -240,14 +245,30 @@ project-audit-council/
 
 ## Validation
 
-Run the same core validation locally and in CI:
+Run the full validation suite locally and in CI:
 
 ```bash
+python scripts/run_validation_suite.py
+```
+
+Or run the individual commands directly:
+
+```bash
+python scripts/sync_packaging.py
 python scripts/validate_repo.py
 python -m compileall scripts skills/project-audit-council/scripts
+python -m unittest discover -s tests -v
 python skills/project-audit-council/scripts/audit_probe.py --root . --json
 git diff --check
 ```
+
+## Examples, Evals, and Benchmark
+
+- invocation examples: [examples/auto-invocation.md](examples/auto-invocation.md), [examples/explicit-invocation.md](examples/explicit-invocation.md)
+- audit examples: [examples/full-audit-example.md](examples/full-audit-example.md), [examples/diff-audit-example.md](examples/diff-audit-example.md), [examples/skeptical-review-example.md](examples/skeptical-review-example.md)
+- synthetic report example: [examples/synthetic-benchmark-report.md](examples/synthetic-benchmark-report.md)
+- activation eval dataset: [evals/dataset.json](evals/dataset.json)
+- synthetic benchmark manifest: [benchmark/manifest.json](benchmark/manifest.json)
 
 ## Links
 
@@ -270,9 +291,9 @@ git diff --check
 ## Roadmap
 
 - Publish community feedback and compatibility reports
-- Add sample audit outputs with sanitized evidence
+- Add live eval execution guidance for Codex and Claude Code runs
 - Add more stack-specific references where they improve signal
-- Expand installation smoke tests as public CLIs stabilize
+- Expand benchmark fixtures only when they add clear coverage value
 
 ## Contributing
 

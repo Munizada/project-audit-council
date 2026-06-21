@@ -1,6 +1,6 @@
 ---
 name: project-audit-council
-description: Audit an entire software repository for broken code, security vulnerabilities, secrets, dependency risk, architecture problems, backend/API issues, frontend issues, database integrity, DevOps/production readiness, tests, build health, and business-logic abuse. Use when asked to audit, scan, inspect, review, validate, production-check, security-review, red-team, or find what is wrong with a project.
+description: Perform evidence-based audits of a repository, subsystem, branch, pull request, or diff for security, breakage, dependency risk, architecture problems, database integrity, and production readiness. Use for audits, red-team reviews, production checks, and fix planning. Not for ordinary feature work or small edits.
 ---
 
 # Project Audit Council
@@ -62,7 +62,7 @@ Infer the mode from the user request. If unclear, use `deep`.
 
 ## Supporting references
 
-Load these files when the topic is relevant:
+Load these files only when the topic is relevant:
 
 - `references/severity-model.md` for severity classification.
 - `references/evidence-standard.md` for proof requirements.
@@ -77,6 +77,7 @@ Load these files when the topic is relevant:
 - `references/devops-production-checklist.md` for deployment and production readiness.
 - `references/architecture-checklist.md` for architecture and maintainability.
 - `references/report-template.md` for final report structure.
+- `templates/fix-followup-prompt.md` when the user asks for a selective remediation follow-up after the audit.
 
 Use `scripts/audit_probe.py` when allowed and useful. It performs safe repository discovery and suggests likely verification commands without running destructive checks.
 
@@ -95,6 +96,12 @@ Identify what the user wants:
 - fix plan after an audit
 
 If the user gave no scope, audit the whole repository.
+
+Example explicit invocation:
+
+```text
+Use Project Audit Council to audit this repository in deep mode. Do not modify files.
+```
 
 ### 2. Repository discovery
 
@@ -130,18 +137,18 @@ Detect:
 
 Before running commands, inspect project scripts.
 
-Prefer safe existing commands such as:
+Prefer project-defined commands that fit the command policy. Common candidates include:
 
-- install with existing lockfile/package manager
-- lint/check/format-check
-- typecheck/static analysis
-- test
-- build
-- native audit commands
+- read-only discovery commands
+- lint or check commands
+- `format:check`, not `format`
+- typecheck or static analysis
+- test and build commands that may create local artifacts
+- native audit commands that do not install dependencies
 
 Do not assume a script exists. Verify first.
 
-If a command may be expensive, destructive, external, or environment-dependent, explain the risk and either skip it or ask for permission depending on the environment.
+If a command may be expensive, mutating, destructive, external, or environment-dependent, explain the risk and either skip it or ask for permission depending on the environment.
 
 ### 4. Specialist passes
 
@@ -250,6 +257,8 @@ The final report must include:
 - ready-to-send follow-up prompt for safe fixes
 
 Keep the report useful. Avoid generic advice unless tied to the actual project.
+
+When the user wants example prompts, prefer the public files in `examples/` instead of loading user-facing prompt examples into context unnecessarily.
 
 ## Follow-up fixing behavior
 

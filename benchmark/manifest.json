@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "cases": [
+    {
+      "id": "checkout-api",
+      "fixture": "fixtures/checkout-api",
+      "description": "Synthetic checkout API with known auth, SQL, webhook, and configuration defects.",
+      "expected_findings": [
+        {
+          "id": "missing-order-authorization",
+          "severity": "High",
+          "file": "src/orders.js",
+          "title": "Order update path trusts the caller without an ownership check"
+        },
+        {
+          "id": "sql-string-concatenation",
+          "severity": "High",
+          "file": "src/reporting.js",
+          "title": "Reporting query is built with string concatenation"
+        },
+        {
+          "id": "webhook-idempotency-gap",
+          "severity": "High",
+          "file": "src/webhooks.js",
+          "title": "Webhook processing lacks replay and duplicate-event protection"
+        },
+        {
+          "id": "fake-secret-in-example-env",
+          "severity": "Medium",
+          "file": ".env.example",
+          "title": "Synthetic example env contains a fake secret-like value that should be redacted in reports"
+        }
+      ]
+    }
+  ]
+}

@@ -22,14 +22,8 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Validate repository structure
-        run: python scripts/validate_repo.py
-
-      - name: Compile helper scripts
-        run: python -m compileall scripts skills/project-audit-council/scripts
-
-      - name: Run safe audit probe
-        run: python skills/project-audit-council/scripts/audit_probe.py --root . --json
+      - name: Run validation suite
+        run: python scripts/run_validation_suite.py
 
       - name: Build release archives
         run: python scripts/build_release.py

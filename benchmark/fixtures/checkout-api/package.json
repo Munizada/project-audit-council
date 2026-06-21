@@ -1,0 +1,9 @@
+{
+  "name": "checkout-api-fixture",
+  "private": true,
+  "scripts": {
+    "test": "node --test",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  }
+}
