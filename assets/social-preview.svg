@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" fill="none">
+  <rect width="1280" height="640" fill="#09111F"/>
+  <rect x="36" y="36" width="1208" height="568" rx="28" fill="#0F172A" stroke="#23314F"/>
+  <g opacity="0.25">
+    <path d="M120 118H1160" stroke="#1E293B"/>
+    <path d="M120 214H1160" stroke="#1E293B"/>
+    <path d="M120 310H1160" stroke="#1E293B"/>
+    <path d="M120 406H1160" stroke="#1E293B"/>
+    <path d="M120 502H1160" stroke="#1E293B"/>
+    <path d="M202 92V548" stroke="#1E293B"/>
+    <path d="M394 92V548" stroke="#1E293B"/>
+    <path d="M586 92V548" stroke="#1E293B"/>
+    <path d="M778 92V548" stroke="#1E293B"/>
+    <path d="M970 92V548" stroke="#1E293B"/>
+  </g>
+  <g transform="translate(108 140)">
+    <rect x="0" y="0" width="270" height="270" rx="36" fill="#0B1220" stroke="#334155"/>
+    <path d="M135 34L216 69V138C216 198 180 248 135 270C90 248 54 198 54 138V69L135 34Z" fill="#10233D" stroke="#7DD3FC" stroke-width="7"/>
+    <path d="M135 92V170" stroke="#E0F2FE" stroke-width="10" stroke-linecap="round"/>
+    <path d="M97 131H173" stroke="#E0F2FE" stroke-width="10" stroke-linecap="round"/>
+    <circle cx="214" cy="214" r="30" fill="#09111F" stroke="#22C55E" stroke-width="8"/>
+    <path d="M235 235L263 263" stroke="#22C55E" stroke-width="10" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(436 172)">
+    <text x="0" y="0" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="68" font-weight="700">Project Audit Council</text>
+    <text x="0" y="62" fill="#7DD3FC" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="600">Evidence-based multi-pass repository audits</text>
+    <text x="0" y="138" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="28">Codex. Claude Code. Agent Skills-compatible workflows.</text>
+    <text x="0" y="188" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="28">Analysis-only by default. Evidence before claims.</text>
+    <g transform="translate(0 246)">
+      <rect x="0" y="0" width="184" height="46" rx="12" fill="#10233D" stroke="#1D4ED8"/>
+      <text x="24" y="30" fill="#DBEAFE" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="600">Analysis only</text>
+      <rect x="202" y="0" width="176" height="46" rx="12" fill="#0F2A1C" stroke="#22C55E"/>
+      <text x="227" y="30" fill="#DCFCE7" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="600">Evidence first</text>
+      <rect x="396" y="0" width="196" height="46" rx="12" fill="#2A1A08" stroke="#F59E0B"/>
+      <text x="420" y="30" fill="#FDE68A" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="600">Portable packaging</text>
+    </g>
+  </g>
+</svg>

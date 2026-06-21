@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security advisories
+    url: https://github.com/Munizada/project-audit-council/security
+    about: Report vulnerabilities through the repository security flow.
+  - name: Discussions
+    url: https://github.com/Munizada/project-audit-council/discussions
+    about: Ask questions or discuss broader ideas.

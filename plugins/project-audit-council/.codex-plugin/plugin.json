@@ -1,0 +1,13 @@
+{
+  "name": "project-audit-council",
+  "version": "0.1.0",
+  "description": "Evidence-based multi-pass repository audits for coding agents.",
+  "author": {
+    "name": "Munizada",
+    "url": "https://github.com/Munizada"
+  },
+  "homepage": "https://github.com/Munizada/project-audit-council",
+  "repository": "https://github.com/Munizada/project-audit-council",
+  "license": "MIT",
+  "skills": "./skills/"
+}

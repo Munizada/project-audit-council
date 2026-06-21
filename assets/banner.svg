@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="420" viewBox="0 0 1600 420" fill="none">
+  <rect width="1600" height="420" fill="#09111F"/>
+  <rect x="32" y="32" width="1536" height="356" rx="24" fill="#0F172A" stroke="#23314F"/>
+  <g opacity="0.25">
+    <path d="M160 60V360" stroke="#1E293B"/>
+    <path d="M420 60V360" stroke="#1E293B"/>
+    <path d="M680 60V360" stroke="#1E293B"/>
+    <path d="M940 60V360" stroke="#1E293B"/>
+    <path d="M1200 60V360" stroke="#1E293B"/>
+    <path d="M1460 60V360" stroke="#1E293B"/>
+    <path d="M80 120H1520" stroke="#1E293B"/>
+    <path d="M80 210H1520" stroke="#1E293B"/>
+    <path d="M80 300H1520" stroke="#1E293B"/>
+  </g>
+  <g transform="translate(98 102)">
+    <rect x="0" y="0" width="228" height="228" rx="32" fill="#0B1220" stroke="#334155"/>
+    <path d="M114 28L183 58V117C183 168 152 211 114 228C76 211 45 168 45 117V58L114 28Z" fill="#10233D" stroke="#7DD3FC" stroke-width="6"/>
+    <path d="M114 76V142" stroke="#A5F3FC" stroke-width="8" stroke-linecap="round"/>
+    <path d="M82 110H146" stroke="#A5F3FC" stroke-width="8" stroke-linecap="round"/>
+    <circle cx="164" cy="167" r="24" fill="#0B1220" stroke="#22C55E" stroke-width="6"/>
+    <path d="M181 184L205 208" stroke="#22C55E" stroke-width="8" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(392 114)">
+    <text x="0" y="0" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="64" font-weight="700">Project Audit Council</text>
+    <text x="0" y="56" fill="#7DD3FC" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="600">Evidence-based multi-pass repository audits</text>
+    <text x="0" y="120" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="24">Security. Architecture. QA. Database. DevOps. Skeptical review.</text>
+    <g transform="translate(0 164)">
+      <rect x="0" y="0" width="182" height="42" rx="12" fill="#10233D" stroke="#1D4ED8"/>
+      <text x="22" y="28" fill="#DBEAFE" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="600">Analysis only</text>
+      <rect x="198" y="0" width="172" height="42" rx="12" fill="#0F2A1C" stroke="#22C55E"/>
+      <text x="223" y="28" fill="#DCFCE7" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="600">Evidence first</text>
+      <rect x="386" y="0" width="201" height="42" rx="12" fill="#2A1A08" stroke="#F59E0B"/>
+      <text x="410" y="28" fill="#FDE68A" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="600">Cross-tool packaging</text>
+    </g>
+  </g>
+</svg>

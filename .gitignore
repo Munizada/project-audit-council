@@ -1,0 +1,30 @@
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node
+node_modules/
+
+# Audit outputs
+audit-report*.md
+audit-report*.json
+*.sarif
+
+# Release outputs
+dist/
+
+# Local settings
+.env
+.env.*
+!.env.example
+.claude/settings.local.json
+.claude.json
+.codex/

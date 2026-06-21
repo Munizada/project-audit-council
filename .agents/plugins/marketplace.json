@@ -1,0 +1,20 @@
+{
+  "name": "project-audit-council",
+  "interface": {
+    "displayName": "Project Audit Council"
+  },
+  "plugins": [
+    {
+      "name": "project-audit-council",
+      "source": {
+        "source": "local",
+        "path": "./plugins/project-audit-council"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

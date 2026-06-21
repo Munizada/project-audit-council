@@ -1,0 +1,32 @@
+name: Compatibility report
+description: Report a successful or failed install on a specific tool/version.
+title: "[Compatibility]: "
+labels:
+  - compatibility
+body:
+  - type: input
+    id: tool
+    attributes:
+      label: Tool
+      description: Codex, Claude Code, or another Agent Skills-compatible tool.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Tool version
+    validations:
+      required: true
+  - type: textarea
+    id: install
+    attributes:
+      label: Install command or flow used
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Result
+      description: What worked, what failed, and any error output.
+    validations:
+      required: true

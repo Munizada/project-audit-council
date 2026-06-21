@@ -1,0 +1,46 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Validate repository structure
+        run: python scripts/validate_repo.py
+
+      - name: Compile helper scripts
+        run: python -m compileall scripts skills/project-audit-council/scripts
+
+      - name: Run safe audit probe
+        run: python skills/project-audit-council/scripts/audit_probe.py --root . --json
+
+      - name: Build release archives
+        run: python scripts/build_release.py
+
+      - name: Publish release
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          tag="${GITHUB_REF_NAME}"
+          if gh release view "$tag" >/dev/null 2>&1; then
+            gh release upload "$tag" dist/project-audit-council-skill-"$tag".zip dist/project-audit-council-plugin-"$tag".zip --clobber
+          else
+            gh release create "$tag" dist/project-audit-council-skill-"$tag".zip dist/project-audit-council-plugin-"$tag".zip --title "Project Audit Council $tag" --notes-file docs/releases/v0.1.0.md
+          fi

@@ -1,0 +1,23 @@
+{
+  "name": "project-audit-council",
+  "description": "Public marketplace for the Project Audit Council audit plugin.",
+  "owner": {
+    "name": "Munizada"
+  },
+  "plugins": [
+    {
+      "name": "project-audit-council",
+      "displayName": "Project Audit Council",
+      "source": "./",
+      "description": "Evidence-based multi-pass repository audits for coding agents.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Munizada",
+        "url": "https://github.com/Munizada"
+      },
+      "homepage": "https://github.com/Munizada/project-audit-council",
+      "repository": "https://github.com/Munizada/project-audit-council",
+      "license": "MIT"
+    }
+  ]
+}
